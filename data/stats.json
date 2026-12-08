@@ -1,19 +1,19 @@
 [
     {
-        "value": "14+",
-        "label": "teams use the internal observability platform I built and scaled"
+        "value": "₹12.35L",
+        "label": "annualized Azure savings from an observability cost optimization I self-initiated"
     },
     {
-        "value": "95%",
+        "value": "90%",
         "label": "fewer production errors from chatbot configuration, after I built a safer way to manage it"
+    },
+    {
+        "value": "8s → 2s",
+        "label": "average chatbot response time, using Elasticsearch fuzzy matching and vector search"
     },
     {
         "value": "60%",
         "prefix": "up to",
         "label": "less API traffic after adding caching at the API gateway"
-    },
-    {
-        "value": "8s → 4s",
-        "label": "approximate query time in a conversational AI module, using fuzzy and vector search"
     }
 ]

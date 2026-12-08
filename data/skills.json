@@ -5,22 +5,18 @@
   },
   {
     "group": "Frameworks",
-    "items": ["React/Next.js", "Tailwind/CSS", "Nest.js", "Spring Boot"]
+    "items": ["React", "Next.js", "Tailwind CSS", "Nest.js", "Spring Boot"]
   },
   {
     "group": "Cloud & DevOps",
-    "items": [
-      "GCP",
-      "Kubernetes",
-      "Terraform",
-      "Kafka",
-      "ETL",
-      "IAM",
-      "Networking"
-    ]
+    "items": ["GCP", "Kubernetes", "Docker", "Terraform", "ArgoCD", "Kafka", "Networking"]
   },
   {
-    "group": "Databases",
-    "items": ["PostgreSQL", "MySQL", "Elasticsearch", "BigQuery", "Redis"]
+    "group": "Databases & Search",
+    "items": ["PostgreSQL", "MySQL", "Redis", "Elasticsearch", "BigQuery", "ClickHouse"]
+  },
+  {
+    "group": "AI & LLMs",
+    "items": ["MCP", "LiteLLM", "Vertex AI"]
   }
 ]

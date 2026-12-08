@@ -8,28 +8,33 @@
     "link": "https://bajajfinservhealth.in",
     "highlights": [
       {
-        "title": "ObservRx",
-        "what": "Internal observability platform",
-        "text": "Built and scaled a proof-of-concept into an internal observability platform used by 14+ teams, with MCP-driven RCA workflows that generate structured insights and raise actionable tickets."
+        "title": "Azure cost optimization",
+        "what": "Observability spend across Log Analytics, Sentinel and Fabric",
+        "text": "Self-initiated a cost optimization across 7 Log Analytics workspaces, using KQL table-level billing analysis and Resource Graph dependency checks to safely move high-volume tables to Basic tier, delivering INR 12.35L/year in annualized savings."
       },
       {
-        "title": "PharmaAI",
-        "what": "Conversational AI module",
-        "text": "Implemented Elasticsearch fuzzy search and vectorized ambiguity resolution, improving conversational accuracy and reducing query latency from 8+ seconds to around 4 seconds."
+        "title": "Enigma continuous deployment",
+        "what": "Event-driven CD on AWS",
+        "text": "Engineered event-driven continuous deployment with ECR, EventBridge and SSM, enabling per-service zero-touch deploys on EC2 ahead of an AWS Marketplace SaaS launch."
       },
       {
         "title": "Bot Journey Builder",
         "what": "Tool for configuring chatbot conversation flows",
-        "text": "Designed and developed validation gates, draft vs live diffing, audit trails and RBAC, reducing configuration-related production errors by 95%."
+        "text": "Independently conceived and delivered an internal app replacing direct DB edits of bot flows and configs that caused near-daily production breakages; added validation gates, draft vs live diffing, audit trails and RBAC, cutting config-related production errors by 90%."
+      },
+      {
+        "title": "PharmaAI",
+        "what": "Conversational AI chatbot",
+        "text": "Improved search with Elasticsearch fuzzy matching and vector search to resolve ambiguous queries, raising answer accuracy and lowering average response time by 75%, from 8 to 2 seconds."
       },
       {
         "title": "Serum WhatsApp Bot",
-        "badge": "Limelight Award 2025",
+        "badge": "Limelight Award 2026",
         "what": "Healthcare chatbot on WhatsApp",
-        "text": "Built and launched from scratch to production, owning end-to-end journey design, validations and backend integrations for live healthcare workflows."
+        "text": "Shipped to production, owning end-to-end journey design, validations and backend integrations for live healthcare workflows."
       }
     ],
-    "skills": ["MCP", "Elasticsearch", "Azure", "LiteLLM"]
+    "skills": ["Azure", "AWS", "KQL", "Elasticsearch", "MCP", "LiteLLM"]
   },
   {
     "id": "software-engineer-intern",
@@ -41,15 +46,16 @@
     "link": "https://bajajfinservhealth.in",
     "highlights": [
       {
-        "title": "Gateway caching",
-        "text": "Implemented gateway-level caching for listing and master-data services, reducing API traffic by up to 60% while maintaining low latency and correctness."
+        "title": "ObservRx",
+        "what": "Internal observability platform",
+        "text": "Scaled a proof-of-concept into an internal observability platform that cross-validates ELK errors against the database via MCP-driven workflows to generate automated RCAs."
       },
       {
-        "title": "Data integrity",
-        "text": "Led database hygiene by removing 32 obsolete tables across environments, fixing schema inconsistencies, indexing critical fields and resolving data issues causing 5xx errors."
+        "title": "Gateway caching",
+        "text": "Implemented gateway-level caching for listing and master-data services, reducing API traffic by up to 60% while maintaining low latency and correctness."
       }
     ],
-    "skills": ["Spring Boot", "MySQL", "API Gateway"]
+    "skills": ["Spring Boot", "MySQL", "ELK", "MCP", "API Gateway"]
   },
   {
     "id": "full-stack-developer-intern",
@@ -63,11 +69,11 @@
     "highlights": [
       {
         "title": "Cab platform dashboard",
-        "text": "Built an admin dashboard for a cab aggregation platform supporting 800+ drivers and 1000+ monthly customers across two applications."
+        "text": "Built an admin dashboard with fleet management for a cab aggregation platform, managing separate driver and customer apps serving 800+ drivers and 1,100+ monthly customers."
       },
       {
         "title": "College ERP admissions",
-        "text": "Developed and integrated an admissions module handling 1,200+ applications annually, improving conversion through streamlined workflows."
+        "text": "Developed and integrated an admissions module into a college ERP system, handling 1,500+ applications annually and improving conversion through streamlined workflows."
       }
     ],
     "skills": ["React", "Tailwind", "Express", "PostgreSQL"]

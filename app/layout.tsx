@@ -18,7 +18,7 @@ const mono = JetBrains_Mono({
 export const metadata = {
   title: 'Vimal Sakkthi | Portfolio',
   description: 'Personal portfolio of Vimal Sakkthi - Associate Software Engineer at Bajaj Finserv Health, building observability platforms, conversational AI and cloud systems.',
-  keywords: 'Vimal Sakkthi, vimal, software engineer, portfolio, observability, cloud engineer, GCP, full stack, Next.js, Spring Boot',
+  keywords: 'Vimal Sakkthi, vimal, software engineer, portfolio, observability, cloud engineer, GCP, AWS, Azure, full stack, Next.js, Spring Boot',
   metadataBase: new URL("https://www.vimalvs.in"),
   alternates: {
     canonical: "https://www.vimalvs.in"
@@ -96,7 +96,7 @@ export default function RootLayout({
                 '@type': 'Organization',
                 name: 'Bajaj Finserv Health',
               },
-              knowsAbout: ['Software Engineering', 'Observability', 'Cloud Engineering', 'Next.js', 'React.js', 'Spring Boot', 'GCP', 'Kubernetes', 'Elasticsearch'],
+              knowsAbout: ['Software Engineering', 'Observability', 'Cloud Engineering', 'Next.js', 'React.js', 'Spring Boot', 'GCP', 'AWS', 'Azure', 'Kubernetes', 'Elasticsearch', 'MCP'],
               alumniOf: {
                 '@type': 'CollegeOrUniversity',
                 name: 'SRM University',

@@ -10,12 +10,12 @@ export default function About() {
           and CSS. What began as simple curiosity quickly evolved into a passion.
         </p>
         <p>
-          Today I&apos;m an engineer at Bajaj Finserv Health, where I took an
-          internal observability tool from proof-of-concept to a platform used
-          across 14+ teams, and shipped conversational systems for live
-          healthcare workflows. I care about the unglamorous parts that make
-          software trustworthy: validation gates, audit trails, clean data and
-          fast root-cause analysis.
+          Today I&apos;m an engineer at Bajaj Finserv Health, where I cut
+          INR 12.35L a year from our Azure observability bill, built
+          zero-touch deployments on AWS, and shipped conversational systems
+          for live healthcare workflows. I care about the unglamorous parts
+          that make software trustworthy: validation gates, audit trails,
+          clean data and fast root-cause analysis.
         </p>
         <p>
           When I&apos;m not lost in a codebase, you&apos;ll probably find me
