@@ -1,32 +1,32 @@
 [
-    {
-        "id": 1,
-        "title": "About",
-        "href": "#about",
-        "navID": "about"
-    },
-    {
-        "id": 2,
-        "title": "Experience",
-        "href": "#experience",
-        "navID": "experience"
-    },
-    {
-        "id": 3,
-        "title": "Projects",
-        "href": "#projects",
-        "navID": "projects"
-    },
-    {
-        "id": 4,
-        "title": "Skills",
-        "href": "#skills",
-        "navID": "skills"
-    },
-    {
-        "id": 5,
-        "title": "Credentials",
-        "href": "#credentials",
-        "navID": "credentials"
-    }
+  {
+    "id": 1,
+    "title": "About",
+    "href": "#about",
+    "navID": "about"
+  },
+  {
+    "id": 2,
+    "title": "Experience",
+    "href": "#experience",
+    "navID": "experience"
+  },
+  {
+    "id": 3,
+    "title": "Projects",
+    "href": "#projects",
+    "navID": "projects"
+  },
+  {
+    "id": 4,
+    "title": "Skills",
+    "href": "#skills",
+    "navID": "skills"
+  },
+  {
+    "id": 5,
+    "title": "Credentials",
+    "href": "#credentials",
+    "navID": "credentials"
+  }
 ]

@@ -17,7 +17,7 @@ const mono = JetBrains_Mono({
 
 export const metadata = {
   title: 'Vimal Sakkthi | Portfolio',
-  description: 'Personal portfolio of Vimal Sakkthi - Associate Software Engineer at Bajaj Finserv Health, building observability platforms, conversational AI and cloud systems.',
+  description: 'Personal portfolio of Vimal Sakkthi - Associate Software Engineer at Bajaj Finserv Health, building observability platforms, internal tools and cloud systems.',
   keywords: 'Vimal Sakkthi, vimal, software engineer, portfolio, observability, cloud engineer, GCP, AWS, Azure, full stack, Next.js, Spring Boot',
   metadataBase: new URL("https://www.vimalvs.in"),
   alternates: {
@@ -105,7 +105,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="bg-ink font-sans leading-relaxed antialiased selection:bg-signal selection:text-paper">
+      <body className="bg-ink font-sans leading-relaxed antialiased selection:bg-signal selection:text-ink">
         {children}
         
         <Script

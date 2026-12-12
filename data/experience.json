@@ -20,7 +20,7 @@
       {
         "title": "Bot Journey Builder",
         "what": "Tool for configuring chatbot conversation flows",
-        "text": "Independently conceived and delivered an internal app replacing direct DB edits of bot flows and configs that caused near-daily production breakages; added validation gates, draft vs live diffing, audit trails and RBAC, cutting config-related production errors by 90%."
+        "text": "Independently conceived and delivered an internal app replacing direct DB edits of bot flows and configs that caused near-daily production breakages; added validation gates, draft vs live diffing, audit trails and RBAC, cutting config-related production errors by 91%."
       },
       {
         "title": "PharmaAI",
@@ -30,8 +30,8 @@
       {
         "title": "Serum WhatsApp Bot",
         "badge": "Limelight Award 2026",
-        "what": "Healthcare chatbot on WhatsApp",
-        "text": "Shipped to production, owning end-to-end journey design, validations and backend integrations for live healthcare workflows."
+        "what": "WhatsApp bot built for Serum Institute of India",
+        "text": "Designed and shipped a WhatsApp bot for Serum Institute of India to production, owning end-to-end journey design, validations and backend integrations."
       }
     ],
     "skills": ["Azure", "AWS", "KQL", "Elasticsearch", "MCP", "LiteLLM"]

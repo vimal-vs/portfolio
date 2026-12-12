@@ -29,7 +29,7 @@ export default function Hero() {
         </motion.h1>
         <motion.p variants={rise} className="mt-8 max-w-2xl text-xl leading-snug text-mute md:text-2xl">
           I build <span className="text-paper">observability platforms</span>,{" "}
-          <span className="text-paper">conversational AI</span> and the cloud systems that keep live healthcare
+          <span className="text-paper">internal tools</span> and the cloud systems that keep live healthcare
           workflows running.
         </motion.p>
         <motion.div variants={rise}>

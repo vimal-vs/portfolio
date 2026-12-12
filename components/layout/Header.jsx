@@ -55,12 +55,12 @@ export default function Header() {
         >
           vimal<span className="text-signal">.</span>vs
         </a>
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-0.5 md:flex lg:gap-1">
           {NavElements.map((element) => (
             <a
               key={element.id}
               href={element.href}
-              className={`relative rounded-full px-3 py-1.5 text-sm transition-colors ${
+              className={`relative rounded-full px-2.5 py-1.5 text-sm transition-colors lg:px-3 ${
                 active === element.navID
                   ? "text-ink"
                   : "text-mute hover:text-paper"
